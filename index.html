@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fotgram - Photo Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Economica:ital,wght@0,400;0,700;1,400;1,700&family=Raleway:ital,wght@0,700;1,700&display=swap" rel="stylesheet">  
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="icon" type="image/png" href="img/PNG/favicon.png">
+
+</head>
+
+<body>
+
+    <header class="header">
+      <div class="svg-container">
+        <img class="logo-image" src="./img/SVG/Fotogram_Logo.svg" alt="Fotogram Logo">
+      </div>
+    </header>
+  
+    <h1>Your personal photo album</h1>
+
+    <main class="gallery-container">
+            <img class="image" src="./img/pictures/cat1.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat2.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat3.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat4.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat5.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat6.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat7.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat8.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat9.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat10.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat11.jpg" alt="picture of a cat"> 
+            <img class="image" src="./img/pictures/cat12.jpg" alt="picture of a cat">            
+    </main>
+
+        <div class="modal-overlay-wrapper">  
+            <div class="modal-overlay" id="modalOverlay">   
+                <span class="close-button">&times;</span>  <!-- &times;: Ein HTML-Entity, das das Multiplikationssymbol (×) darstellt. Es wird oft als „X“-Schaltfläche verwendet, da es optisch einem „X“ ähnelt. -->
+                <button class="nav-button prev-button"><i class="fas fa-chevron-left"></i></button>    <!-- <i> Anzeige von Icons (hier aus der Bibliothek Font Awesome).fas: Definiert den Icon-Stil ("Solid" aus Font Awesome). -->
+                <button class="nav-button next-button"><i class="fas fa-chevron-right"></i></button>   <!-- fas: Definiert den Icon-Stil ("Solid" aus Font Awesome). fa-chevron-left/fa-chevron-right: Spezifische Chevron-Pfeil-Icons (Links/Rechts). -->
+                
+                <div >                     
+                    <button class="slideshow-button" id="slideshowButton">Slideshow</button>
+                </div>
+
+                <div class="modal-content">                     
+                    <img class="full-image" id="expandedImage">  
+                </div>
+               
+                <div class="image-counter" id="imageCounter"></div>
+           
+            </div>
+        </div> 
+
+    <footer class="footer"></footer>
+    
+    <script src="./script.js"></script>
+
+</body>
+</html>
